@@ -1,7 +1,7 @@
 # 02. Praktikum HSRP (Hot Standby Router Protocol) dengan Cisco Packet Tracer
 
 
-![Topologi praktikum HSRP](topology.png)
+![Topologi praktikum HSRP](topologi.png)
 
 ## Latar Belakang
 
