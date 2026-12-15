@@ -1,6 +1,5 @@
 # 02. Praktikum HSRP (Hot Standby Router Protocol) dengan Cisco Packet Tracer
 
-Praktikum individu **Pertemuan 13**, mata kuliah **Integrasi Jaringan Mandiri / Mobile**. Mengonfigurasi HSRP pada dua router, memverifikasi peran Active dan Standby, lalu menguji failover.
 
 ![Topologi praktikum HSRP](topology.png)
 
