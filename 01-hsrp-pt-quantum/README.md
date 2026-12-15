@@ -2,7 +2,7 @@
 
 Proyek kelompok mata kuliah **Integrasi Jaringan Mandiri / Mobile**. Merancang ulang jaringan PT. Quantum Jakarta dari satu jalur menjadi dua jalur berbasis **Hot Standby Router Protocol (HSRP)** di Cisco Packet Tracer, lalu mengukur kinerja failover-nya.
 
-![Topologi 2: jaringan dengan HSRP](topology-after.png)
+![Topologi 2: jaringan dengan HSRP](TOPOLOGI HSRP.png)
 
 ## Latar Belakang
 
