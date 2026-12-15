@@ -2,7 +2,7 @@
 
 Praktikum individu **Pertemuan 6**, mata kuliah **Integrasi Jaringan Mandiri / Mobile**. Mengamati cara kerja Spanning Tree Protocol (STP), menentukan root bridge, melihat port yang diblokir, lalu membandingkan waktu pemulihan STP dan RSTP, serta menguji PortFast.
 
-![Topologi praktikum STP dan RSTP](topology.png)
+![Topologi praktikum STP dan RSTP](Topologi.png)
 
 ## Latar Belakang
 
